@@ -1,0 +1,83 @@
+site_name: phyphox:mini
+site_description: Sensor module in key-fob size for experiments with the smartphone app phyphox
+site_url: https://dorsel89.github.io/phyphox-mini/
+repo_url: https://github.com/Dorsel89/phyphox-mini
+repo_name: phyphox-mini
+edit_uri: ""
+copyright: phyphox:mini · <a href="mailto:tools@phyphox.org">tools@phyphox.org</a>
+
+docs_dir: docs
+site_dir: site
+
+theme:
+  name: material
+  language: de
+  icon:
+    logo: material/access-point
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Dunkles Design
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Helles Design
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: de
+          default: true
+          name: Deutsch
+          build: true
+        - locale: en
+          name: English
+          build: true
+          site_description: Sensor module in key-fob size for experiments with the smartphone app phyphox
+          nav_translations:
+            Start: Home
+            Experimente: Experiments
+            Unterricht: Classroom
+            Technische Daten: Specifications
+            Firmware: Firmware
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Start: index.md
+  - Experimente: experiments.md
+  - Unterricht: classroom.md
+  - Technische Daten: specs.md
+  - Firmware: firmware.md
