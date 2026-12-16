@@ -3,20 +3,6 @@
 The phyphox:mini is made for schools, universities and out-of-school labs.
 The experiments start with sensible defaults and need no prior knowledge.
 
-## Booklet
-
-<div class="grid cards" markdown>
-
--   :material-book-open-page-variant:{ .lg } **The phyphox:mini booklet**
-
-    ---
-
-    Short instructions and ideas for experiments, A6 format (in German).
-
-    [:material-download: Download PDF](assets/downloads/phyphox-mini-heft.pdf){ .md-button }
-
-</div>
-
 ## Ideas for experiments
 
 | Experiment | What you see | phyphox experiment |

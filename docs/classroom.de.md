@@ -3,20 +3,6 @@
 Das phyphox:mini ist für den Einsatz in Schule, Hochschule und an außerschulischen Lernorten gebaut.
 Die Experimente starten mit sinnvollen Standardwerten und brauchen kein Vorwissen.
 
-## Anleitungsheft
-
-<div class="grid cards" markdown>
-
--   :material-book-open-page-variant:{ .lg } **Das Heft zum phyphox:mini**
-
-    ---
-
-    Kurze Anleitung und Versuchsideen im Format DIN A6.
-
-    [:material-download: PDF herunterladen](assets/downloads/phyphox-mini-heft.pdf){ .md-button }
-
-</div>
-
 ## Versuchsideen
 
 | Versuch | Was man sieht | Experiment |

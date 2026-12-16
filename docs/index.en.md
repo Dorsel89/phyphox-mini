@@ -124,7 +124,7 @@ to the free app <a href="https://phyphox.org">phyphox</a>.</p>
 
 ## More
 
-- [Classroom](classroom.md): booklet, ideas for experiments, tips for many devices in one room
+- [Classroom](classroom.md): ideas for experiments, tips for many devices in one room
 - [Specifications](specs.md): sensors, ranges, power consumption
 - [Firmware](firmware.md): current version, update with a smartphone
 
