@@ -61,6 +61,7 @@ plugins:
             Unterricht: Classroom
             Technische Daten: Specifications
             Firmware: Firmware
+            Entwickler-Doku: Developer docs
 
 markdown_extensions:
   - admonition
@@ -81,3 +82,4 @@ nav:
   - Unterricht: classroom.md
   - Technische Daten: specs.md
   - Firmware: firmware.md
+  - Entwickler-Doku: https://dorsel89.github.io/phyphox-mini-firmware/

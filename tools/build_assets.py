@@ -1,6 +1,6 @@
 """Generate the images and the experiment pages of the phyphox:mini product page.
 
-Run locally from anywhere:  python tools/build_assets.py
+Run locally from anywhere:  python tools/build_assets.py [--booklet]
 
 The sources live in the surrounding phyphox-tools folder (photos, experiment
 icons, the phyphox experiments, the booklet), which is not part of this
@@ -12,7 +12,8 @@ Outputs:
   docs/assets/img/board-<lang>-<light|dark>.webp labelled board, de/en, black/white text
   docs/assets/icons/<experiment>.png            experiment icons
   docs/assets/qr/<experiment>.svg               QR codes that open the experiment in phyphox
-  docs/assets/downloads/phyphox-mini-heft.pdf   booklet (preview PDF)
+  docs/assets/downloads/phyphox-mini-heft.pdf   booklet, only with --booklet (not on the page
+                                                until the final print version is ready)
   docs/experiments.de.md, docs/experiments.en.md
 """
 
@@ -260,7 +261,8 @@ def experiments():
 # --------------------------------------------------------------------------- main
 
 def main():
-    for src in (PHOTOS, ICONS, EXPERIMENTS, BOOKLET):
+    with_booklet = "--booklet" in sys.argv[1:]
+    for src in (PHOTOS, ICONS, EXPERIMENTS) + ((BOOKLET,) if with_booklet else ()):
         if not src.exists():
             sys.exit(f"missing source: {src}")
     print("photos")
@@ -268,6 +270,8 @@ def main():
     board()
     print("experiments")
     experiments()
+    if not with_booklet:
+        return
     print("booklet")
     dst = ASSETS / "downloads" / "phyphox-mini-heft.pdf"
     dst.parent.mkdir(parents=True, exist_ok=True)
